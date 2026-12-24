@@ -8,5 +8,3 @@ playwright-report/
 *.log
 .vercel/
 
-.vercel
-.env*
